@@ -1,0 +1,49 @@
+p {
+  color: whitesmoke;
+  background-color: red
+}
+
+.especial {
+  background-color: cadetblue;
+  color: yellow;
+  font-size: 20px;
+}
+
+.titular {
+  font-size: 40px;
+}
+
+#enunciado {
+  background-color: darkgoldenrod;
+  color: rgb(82, 19, 19)
+}
+
+h1#principal.especial {
+  background-color: aquamarine;
+  color: black;
+}
+
+.contenedor>p {
+  background-color: crimson;
+  color: black;
+}
+
+.card span {
+  color: red;
+}
+
+.contenedor .card h1 {
+  background-color: blue;
+  font-size: 30px;
+}
+
+.card h1 {
+  color: purple;
+  font-size: 50px;
+}
+
+.contenedor p,
+.contenedor h1 {
+  background-color: blue;
+  font-size: 30px;
+}
